@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tech & Architecture · GHOST IN THE NODE</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-effects" aria-hidden="true"></div>
+  <header class="site-header">
+    <div class="wrap">
+      <p class="back-docs"><a href="../index.html">← Project website</a> · <a href="index.html">Documentation</a></p>
+      <h1 class="logo"><span>GHOST</span> IN THE NODE</h1>
+      <p class="tagline lang-en">Tech & architecture overview</p>
+      <p class="tagline lang-ru">Обзор технологий и архитектуры</p>
+      <p class="tagline lang-zh">技术与架构概览</p>
+      <p class="tagline lang-fr">Vue d'ensemble technique & architecture</p>
+      <p class="tagline lang-de">Technik‑ & Architektur‑Überblick</p>
+      <div class="lang-switcher">
+        <button type="button" data-lang="en">EN</button>
+        <button type="button" data-lang="ru">RU</button>
+        <button type="button" data-lang="zh">中文</button>
+        <button type="button" data-lang="fr">FR</button>
+        <button type="button" data-lang="de">DE</button>
+      </div>
+    </div>
+  </header>
+  <main class="wrap content">
+    <div class="section lang-en">
+      <h2>High-level stack</h2>
+      <p>GHOST IN THE NODE is built as a web‑first experience with a dedicated backend and deep Solana integration. The stack looks roughly like this:</p>
+      <ul>
+        <li><strong>Web client</strong> in the browser, connecting with a Solana wallet (e.g. Phantom).</li>
+        <li><strong>Backend services</strong> written in Node.js/TypeScript: REST API, game logic, tick engine, background workers.</li>
+        <li><strong>Stateful storage</strong> in PostgreSQL (for accounts, nodes, histories) and Redis (for sessions, queues, fast counters).</li>
+        <li><strong>Solana programs & SPL tokens</strong> managing DATA, fees and NFTs on‑chain.</li>
+      </ul>
+
+      <h2>Tick engine & simulation</h2>
+      <p>A dedicated <strong>tick engine</strong> advances the world in small, regular steps. On each tick it computes DATA generation, energy regeneration, timers for crafts and cooldowns. This keeps the simulation fair and predictable even when players are offline.</p>
+
+      <h2>Services</h2>
+      <p>The backend is split into separate logical services:</p>
+      <ul>
+        <li><strong>API</strong> — authentication, user‑facing endpoints, wallet linking.</li>
+        <li><strong>Game logic</strong> — node stats, XP, upgrades, combat resolution.</li>
+        <li><strong>Economy</strong> — DATA/SOL flows, fees, burns and sinks.</li>
+        <li><strong>Workers</strong> — long‑running tasks, batch processing, analytics.</li>
+      </ul>
+      <p>This separation makes it easier to adjust economy or gameplay without touching the entire stack at once.</p>
+    </div>
+
+    <div class="section lang-ru">
+      <h2>Высокоуровневый стек</h2>
+      <p>GHOST IN THE NODE задуман как веб‑игра с отдельным бэкендом и глубокой интеграцией с Solana. Стек выглядит примерно так:</p>
+      <ul>
+        <li><strong>Веб‑клиент</strong> в браузере, подключающийся через кошелёк Solana (например, Phantom).</li>
+        <li><strong>Бэкенд‑сервисы</strong> на Node.js/TypeScript: REST API, игровая логика, тик‑энджин, фоновые воркеры.</li>
+        <li><strong>Хранилище</strong> в PostgreSQL (аккаунты, ноды, история) и Redis (сессии, очереди, быстрые счётчики).</li>
+        <li><strong>Программы Solana и SPL‑токены</strong>, отвечающие за DATA, комиссии и NFT ончейн.</li>
+      </ul>
+
+      <h2>Тик‑энджин и симуляция</h2>
+      <p>Отдельный <strong>тик‑энджин</strong> двигает мир маленькими равномерными шагами. На каждом тике он считает генерацию DATA, восстановление энергии, таймеры крафта и кулдауны. Это делает симуляцию честной и предсказуемой, даже когда игроки офлайн.</p>
+
+      <h2>Сервисы</h2>
+      <p>Бэкенд разбит на логические сервисы:</p>
+      <ul>
+        <li><strong>API</strong> — авторизация, внешние эндпоинты, привязка кошелька.</li>
+        <li><strong>Game logic</strong> — статы нод, XP, апгрейды, расчёт боёв.</li>
+        <li><strong>Economy</strong> — потоки DATA/SOL, комиссии, сжигания и синки.</li>
+        <li><strong>Workers</strong> — долгие задачи, батчи, аналитика.</li>
+      </ul>
+      <p>Такую архитектуру проще поддерживать: можно менять экономику или часть геймплея, не переворачивая весь стек.</p>
+    </div>
+
+    <div class="section lang-zh">
+      <h2>高层技术栈</h2>
+      <p>GHOST IN THE NODE 以 Web 为核心体验，配备独立后端与深度 Solana 集成。整体栈大致如下：</p>
+      <ul>
+        <li><strong>Web 客户端</strong> 在浏览器中运行，通过 Solana 钱包（如 Phantom）连接。</li>
+        <li><strong>后端服务</strong> 使用 Node.js/TypeScript：REST API、游戏逻辑、tick 引擎、后台任务等。</li>
+        <li><strong>状态存储</strong> 使用 PostgreSQL（账户、节点、历史记录）与 Redis（会话、队列、计数器）。</li>
+        <li><strong>Solana 程序与 SPL 代币</strong> 负责 DATA、手续费与 NFT 的链上部分。</li>
+      </ul>
+
+      <h2>Tick 引擎与模拟</h2>
+      <p>独立的 <strong>tick 引擎</strong> 以固定频率推动世界前进。每个 tick 会计算 DATA 生成、能量恢复、制作与冷却时间等，使模拟在玩家离线时也保持公平与可预测。</p>
+
+      <h2>服务划分</h2>
+      <p>后端被拆分为多个逻辑服务：</p>
+      <ul>
+        <li><strong>API</strong> —— 认证、对外接口、钱包绑定。</li>
+        <li><strong>Game logic</strong> —— 节点属性、XP、升级、战斗结算。</li>
+        <li><strong>Economy</strong> —— DATA/SOL 流向、手续费、燃烧与消耗池。</li>
+        <li><strong>Workers</strong> —— 长耗时任务、批处理、分析。</li>
+      </ul>
+      <p>这种划分让我们能在不大改整套系统的情况下，独立调整经济或玩法模块。</p>
+    </div>
+
+    <div class="section lang-fr">
+      <h2>Stack haut niveau</h2>
+      <p>GHOST IN THE NODE est pensé comme une expérience web, avec un backend dédié et une intégration poussée à Solana. Le stack ressemble à ceci :</p>
+      <ul>
+        <li><strong>Client web</strong> dans le navigateur, via un wallet Solana (ex. Phantom).</li>
+        <li><strong>Services backend</strong> en Node.js/TypeScript : API REST, logique de jeu, moteur de ticks, workers.</li>
+        <li><strong>Stockage</strong> dans PostgreSQL (comptes, nœuds, historiques) et Redis (sessions, files, compteurs rapides).</li>
+        <li><strong>Programmes Solana & tokens SPL</strong> pour gérer DATA, frais et NFT on‑chain.</li>
+      </ul>
+
+      <h2>Moteur de ticks & simulation</h2>
+      <p>Un <strong>moteur de ticks</strong> dédié fait avancer le monde par petits pas réguliers. À chaque tick, il calcule la génération de DATA, la régénération d’énergie, les timers de craft et les cooldowns, ce qui garde la simulation équitable et prévisible, même hors‑ligne.</p>
+
+      <h2>Services</h2>
+      <p>Le backend est découpé en plusieurs services logiques :</p>
+      <ul>
+        <li><strong>API</strong> — authentification, endpoints publics, lien avec le wallet.</li>
+        <li><strong>Game logic</strong> — stats des nœuds, XP, upgrades, résolution des combats.</li>
+        <li><strong>Economy</strong> — flux de DATA/SOL, frais, burn et sinks.</li>
+        <li><strong>Workers</strong> — tâches longues, batchs, analytics.</li>
+      </ul>
+      <p>Cette architecture facilite les ajustements : on peut retoucher l’économie ou le gameplay sans tout réécrire.</p>
+    </div>
+
+    <div class="section lang-de">
+      <h2>High‑Level‑Stack</h2>
+      <p>GHOST IN THE NODE ist als Web‑Erlebnis mit eigenem Backend und tiefer Solana‑Integration angelegt. Der Stack sieht grob so aus:</p>
+      <ul>
+        <li><strong>Web‑Client</strong> im Browser, verbunden über eine Solana‑Wallet (z.B. Phantom).</li>
+        <li><strong>Backend‑Services</strong> in Node.js/TypeScript: REST‑API, Game‑Logic, Tick‑Engine, Hintergrund‑Worker.</li>
+        <li><strong>Persistenz</strong> in PostgreSQL (Accounts, Nodes, Historien) und Redis (Sessions, Queues, schnelle Zähler).</li>
+        <li><strong>Solana‑Programme & SPL‑Token</strong> für DATA, Gebühren und NFTs on‑chain.</li>
+      </ul>
+
+      <h2>Tick‑Engine & Simulation</h2>
+      <p>Eine eigene <strong>Tick‑Engine</strong> bewegt die Welt in kleinen, regelmäßigen Schritten. Sie berechnet bei jedem Tick DATA‑Generierung, Energie‑Regeneration, Craft‑Timer und Cooldowns und hält die Simulation damit fair und vorhersagbar – auch wenn Spieler offline sind.</p>
+
+      <h2>Services</h2>
+      <p>Das Backend ist in mehrere logische Services aufgeteilt:</p>
+      <ul>
+        <li><strong>API</strong> – Authentifizierung, öffentliche Endpunkte, Wallet‑Verknüpfung.</li>
+        <li><strong>Game logic</strong> – Node‑Stats, XP, Upgrades, Kampfauswertung.</li>
+        <li><strong>Economy</strong> – DATA/SOL‑Flows, Fees, Burns und Sinks.</li>
+        <li><strong>Workers</strong> – Langläufer‑Jobs, Batch‑Verarbeitung, Analytics.</li>
+      </ul>
+      <p>So lassen sich Ökonomie oder Gameplay anpassen, ohne den gesamten Stack auf den Kopf zu stellen.</p>
+    </div>
+
+    <footer class="site-footer">
+      <p><a href="../index.html" class="back-top">← Back to project website</a></p>
+      <p><a href="index.html" class="back-top">Documentation home</a></p>
+      <div class="footer-contacts">
+        <p><strong>Bogdan Alakhov</strong> — Founder · Email: <a href="mailto:ghostinthenode@outlook.com">ghostinthenode@outlook.com</a></p>
+      </div>
+    </footer>
+  </main>
+  <script src="docs-lang.js"></script>
+</body>
+</html>
+

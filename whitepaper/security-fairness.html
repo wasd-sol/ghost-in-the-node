@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Security & Fairness · GHOST IN THE NODE</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-effects" aria-hidden="true"></div>
+  <header class="site-header">
+    <div class="wrap">
+      <p class="back-docs"><a href="../index.html">← Project website</a> · <a href="index.html">Documentation</a></p>
+      <h1 class="logo"><span>GHOST</span> IN THE NODE</h1>
+      <p class="tagline lang-en">Security, anti‑abuse and fairness</p>
+      <p class="tagline lang-ru">Безопасность, антиабуз и честность</p>
+      <p class="tagline lang-zh">安全、防滥用与公平性</p>
+      <p class="tagline lang-fr">Sécurité, anti‑abus et équité</p>
+      <p class="tagline lang-de">Sicherheit, Anti‑Abuse und Fairness</p>
+      <div class="lang-switcher">
+        <button type="button" data-lang="en">EN</button>
+        <button type="button" data-lang="ru">RU</button>
+        <button type="button" data-lang="zh">中文</button>
+        <button type="button" data-lang="fr">FR</button>
+        <button type="button" data-lang="de">DE</button>
+      </div>
+    </div>
+  </header>
+  <main class="wrap content">
+    <div class="section lang-en">
+      <h2>Principles</h2>
+      <p>The game handles real on‑chain value, so security and fairness are treated as core design pillars, not as an afterthought. The idea is simple: it should be hard to exploit the system at scale, and honest players should feel that they are playing a strategy game, not competing with scripts.</p>
+
+      <h2>Anti‑bot measures</h2>
+      <ul>
+        <li><strong>Rate limits and session checks</strong> on API calls to make simple loops and macros less effective.</li>
+        <li><strong>Progression patterns</strong> that expect human‑like sessions (bursts and pauses), making 24/7 perfect farming an obvious outlier.</li>
+        <li><strong>Backend audits</strong> on unusual behavior (sudden jumps, repeated identical actions across many accounts) with the ability to freeze or flag suspicious nodes.</li>
+      </ul>
+
+      <h2>Protecting DATA & SOL</h2>
+      <p>DATA and SOL never move “magically”. Withdrawals, fees and burns are wired through transparent, auditable flows. The backend verifies signatures, checks ownership and ensures that all on‑chain interactions match what the game client asks for — no hidden custodial tricks.</p>
+      <p>Inside the game, part of your progression is about <strong>deciding what to expose</strong>: which DATA stays on balance and can be stolen, which part you convert into upgrades or withdraw to your wallet. This means losses come from visible, intentional risk, not from invisible technical exploits.</p>
+
+      <h2>Fair PvP</h2>
+      <p>PvP matchmaking and rewards are tuned to avoid simple farming patterns:</p>
+      <ul>
+        <li>Attacking much weaker players repeatedly quickly becomes inefficient and is limited by the system.</li>
+        <li>Targets rotate and protected states exist after heavy losses, so you do not lose everything to the same opponent over and over.</li>
+        <li>Both attackers and defenders gain XP over time, and the meta encourages learning, scouting and adaptation instead of brute‑forcing one build.</li>
+      </ul>
+    </div>
+
+    <div class="section lang-ru">
+      <h2>Принципы</h2>
+      <p>Игра работает с ончейн‑стоимостью, поэтому безопасность и честность — это базовые столпы дизайна, а не «дополнение потом». Простая цель: сложно эксплуатировать систему в промышленных масштабах, а честные игроки ощущают стратегию, а не войну со скриптами.</p>
+
+      <h2>Борьба с ботами</h2>
+      <ul>
+        <li><strong>Лимиты частоты и проверки сессий</strong> на уровне API, чтобы примитивные циклы и макросы приносили меньше выгоды.</li>
+        <li><strong>Ожидаемый паттерн прогресса</strong> — «рывки и паузы», характерные для людей; идеальный круглосуточный фарм становится заметной аномалией.</li>
+        <li><strong>Аудит поведения на бэкенде</strong> — поиск резких скачков, копипаст‑паттернов по многим аккаунтам и возможность заморозки/флага подозрительных нод.</li>
+      </ul>
+
+      <h2>Защита DATA и SOL</h2>
+      <p>DATA и SOL никогда не двигаются «по магии». Выводы, комиссии и сжигания проходят по прозрачным, аудируемым потокам. Бэкенд проверяет подписи, владение и соответствие всех ончейн‑действий тому, что реально запросил клиент — без скрытого кастодиального слоя.</p>
+      <p>Внутри игры часть прогресса — это <strong>управление экспозицией</strong>: какую DATA оставить на балансе (её могут украсть), а какую превратить в апгрейды или вывести в кошелёк. Так потери происходят из‑за осознанного риска, а не из‑за невидимых технических дыр.</p>
+
+      <h2>Честное PvP</h2>
+      <p>Матчмейкинг и награды в PvP нацелены на то, чтобы не поощрять тупой фарм:</p>
+      <ul>
+        <li>Повторные атаки по сильно более слабым целям быстро становятся невыгодными и ограничиваются системой.</li>
+        <li>Цели ротируются, а после тяжёлых поражений срабатывают защитные статусы, поэтому один и тот же оппонент не может бесконечно выносить тебя подчистую.</li>
+        <li>И атакующие, и защитники со временем получают XP, а мета подталкивает к обучению, разведке и адаптации, а не к забиванию одной кнопки.</li>
+      </ul>
+    </div>
+
+    <div class="section lang-zh">
+      <h2>设计原则</h2>
+      <p>游戏涉及真实链上价值，因此安全性与公平性被当作核心设计支柱，而不是事后补丁。目标很直接：想要在大规模上利用系统应当非常困难，而诚实玩家应感觉自己在玩策略游戏，而不是在和脚本打架。</p>
+
+      <h2>防机器人策略</h2>
+      <ul>
+        <li>在 API 层加入<strong>频率限制与会话校验</strong>，让简单循环和宏脚本的收益变低。</li>
+        <li>通过<strong>期望的人类行为模式</strong>（有节奏的爆发与停顿）识别异常，24 小时完美刷子的行为会很显眼。</li>
+        <li>在后端进行<strong>异常行为审计</strong>（突然的数值跳变、多账号高度一致操作等），并具备冻结或标记可疑节点的能力。</li>
+      </ul>
+
+      <h2>保护 DATA 与 SOL</h2>
+      <p>DATA 与 SOL 的流转不会「凭空发生」。提现、手续费与销毁都通过透明、可审计的路径执行。后端会验证签名、检查所有权，并确保链上操作与客户端请求严格一致——不会有暗箱式托管层。</p>
+      <p>在游戏内部，你的一部分玩法就是<strong>管理风险敞口</strong>：哪些 DATA 保留在余额上、有哪些被用于升级或提现到钱包。这样一来，损失来源于可见且自愿承担的风险，而不是看不见的技术漏洞。</p>
+
+      <h2>公平的 PvP</h2>
+      <p>PvP 的匹配与奖励被设计成尽量弱化单纯刷分套路：</p>
+      <ul>
+        <li>对明显更弱的玩家反复攻击，很快就会变得低效且受到系统限制。</li>
+        <li>目标会轮换，在经历重创后会进入一定的保护状态，不会被同一对手无限清空。</li>
+        <li>进攻与防守双方都会随时间获得 XP，环境鼓励学习、侦查与适应，而不是只靠一套死板配置粗暴碾压。</li>
+      </ul>
+    </div>
+
+    <div class="section lang-fr">
+      <h2>Principes</h2>
+      <p>Le jeu manipule de la valeur on‑chain réelle, donc la sécurité et l’équité sont des piliers de design, pas un ajout tardif. L’objectif : rendre l’exploitation du système à grande échelle difficile, et permettre aux joueurs honnêtes de se sentir dans un jeu de stratégie, pas dans une guerre contre des scripts.</p>
+
+      <h2>Anti‑bots</h2>
+      <ul>
+        <li><strong>Limites de fréquence et vérification de session</strong> au niveau de l’API pour réduire l’intérêt des boucles et macros simples.</li>
+        <li><strong>Modèles de progression attendus</strong> basés sur des sessions humaines (pics et pauses), ce qui rend les farms parfaits 24/7 facilement détectables.</li>
+        <li><strong>Audit backend</strong> des comportements étranges (sauts soudains, mêmes actions répétées sur de nombreux comptes) avec possibilité de geler ou marquer les nœuds suspects.</li>
+      </ul>
+
+      <h2>Protéger DATA & SOL</h2>
+      <p>Les DATA et SOL ne bougent jamais « par magie ». Retraits, frais et burn suivent des flux transparents et auditables. Le backend vérifie les signatures, la propriété et la cohérence entre les actions on‑chain et ce que demande le client — sans couche de custody cachée.</p>
+      <p>Dans le jeu, une partie de votre progression consiste à <strong>gérer ce que vous exposez</strong> : quelle DATA reste sur le solde et peut être volée, quelle part est transformée en upgrades ou en retraits vers votre wallet. Les pertes viennent donc d’un risque visible et choisi, pas de failles invisibles.</p>
+
+      <h2>Un PvP équitable</h2>
+      <p>Le matchmaking et les récompenses en PvP sont pensés pour éviter le farm facile :</p>
+      <ul>
+        <li>Attaquer en boucle des cibles beaucoup plus faibles devient vite inefficace et est limité par le système.</li>
+        <li>Les cibles tournent, et des états de protection apparaissent après de lourdes pertes, évitant que le même adversaire ne vous nettoie en boucle.</li>
+        <li>Attaquants et défenseurs gagnent de l’XP avec le temps, et la méta encourage l’apprentissage, le scouting et l’adaptation plutôt que le spam d’un seul build.</li>
+      </ul>
+    </div>
+
+    <div class="section lang-de">
+      <h2>Grundprinzipien</h2>
+      <p>Das Spiel arbeitet mit realem On‑Chain‑Wert, daher sind Sicherheit und Fairness zentrale Design‑Säulen. Ziel ist es, systematischen Abuse schwierig zu machen und ehrlichen Spielern das Gefühl zu geben, ein Strategiespiel zu spielen – nicht einen Wettlauf gegen Bots.</p>
+
+      <h2>Bot‑Schutz</h2>
+      <ul>
+        <li><strong>Rate‑Limits und Sitzungs‑Checks</strong> auf API‑Ebene, damit simple Loops und Makros deutlich weniger bringen.</li>
+        <li><strong>Erwartete Progress‑Muster</strong> orientiert an menschlichen Sessions (Phasen und Pausen), sodass 24/7‑Perfektfarming auffällt.</li>
+        <li><strong>Backend‑Audits</strong> von auffälligem Verhalten (plötzliche Sprünge, identische Aktionen über viele Accounts) mit Optionen zum Einfrieren oder Flaggen verdächtiger Nodes.</li>
+      </ul>
+
+      <h2>DATA‑ & SOL‑Schutz</h2>
+      <p>DATA und SOL bewegen sich nie „einfach so“. Auszahlungen, Gebühren und Burns laufen über transparente, auditierbare Flows. Das Backend prüft Signaturen, Besitzverhältnisse und stellt sicher, dass alle On‑Chain‑Interaktionen exakt dem entsprechen, was der Client anfordert – ohne versteckte Custody‑Schicht.</p>
+      <p>Im Spiel selbst ist ein Teil deines Fortschritts die <strong>Steuerung der Exposition</strong>: Welche DATA bleibt im Guthaben und ist angreifbar, welchen Teil wandelst du in Upgrades oder Auszahlungen um. Verluste entstehen so aus sichtbarem, gewähltem Risiko statt aus unsichtbaren Exploits.</p>
+
+      <h2>Faires PvP</h2>
+      <p>PvP‑Matchmaking und Belohnungen sind so eingestellt, dass sie triviales Farmen unattraktiv machen:</p>
+      <ul>
+        <li>Wiederholte Angriffe auf deutlich schwächere Spieler werden schnell ineffizient und vom System begrenzt.</li>
+        <li>Ziele rotieren, und nach schweren Verlusten greifen Schutzmechanismen, sodass dich derselbe Gegner nicht endlos ausräumen kann.</li>
+        <li>Angreifer und Verteidiger sammeln mit der Zeit XP, und die Meta fördert Lernen, Scouting und Anpassung statt das stumpfe Ausnutzen eines Builds.</li>
+      </ul>
+    </div>
+
+    <footer class="site-footer">
+      <p><a href="../index.html" class="back-top">← Back to project website</a></p>
+      <p><a href="index.html" class="back-top">Documentation home</a></p>
+      <div class="footer-contacts">
+        <p><strong>Bogdan Alakhov</strong> — Founder · Email: <a href="mailto:ghostinthenode@outlook.com">ghostinthenode@outlook.com</a></p>
+      </div>
+    </footer>
+  </main>
+  <script src="docs-lang.js"></script>
+</body>
+</html>
